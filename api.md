@@ -1,0 +1,5 @@
+project url
+https://oqjtbukgnrsoahmnvjpg.supabase.co
+
+Api KeY
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9xanRidWtnbnJzb2FobW52anBnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ5NDkzMjQsImV4cCI6MjA4MDUyNTMyNH0.ANCEcYv-njR0iXvUZP88qbrWAYDq5hbRCsUn28ScRX4
